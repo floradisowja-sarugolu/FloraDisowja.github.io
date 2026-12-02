@@ -1,0 +1,386 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f9fc;
+      color: #17243b;
+      line-height: 1.7;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 8%;
+      background: white;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+      box-shadow: 0 2px 12px #0000000a;
+    }
+
+    nav h2 {
+      color: #2563eb;
+    }
+
+    nav a {
+      color: #334155;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #2563eb;
+    }
+
+    section {
+      padding: 75px 10%;
+      scroll-margin-top: 65px;
+    }
+
+    .hero {
+      min-height: 450px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .hero small {
+      color: #2563eb;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+
+    .hero h1 {
+      font-size: clamp(35px, 6vw, 55px);
+      margin: 15px 0;
+      line-height: 1.2;
+    }
+
+    .hero h1 span {
+      color: #2563eb;
+    }
+
+    .hero p {
+      max-width: 650px;
+      color: #64748b;
+      font-size: 17px;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 25px;
+      padding: 12px 24px;
+      background: white;
+      color: blue;
+      border-radius: 7px;
+      text-decoration: none;
+    }
+
+    .btn:hover {
+      background: #1d4ed8;
+    }
+
+    .light {
+      background: #eef4ff;
+    }
+
+    .heading {
+      font-size: 30px;
+      margin-bottom: 25px;
+    }
+
+    .about-text {
+      max-width: 800px;
+      color: #526078;
+    }
+
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .skill {
+      padding: 9px 17px;
+      border-radius: 6px;
+      background: white;
+      border: 1px solid #dbe4f0;
+      color: #334155;
+      font-size: 14px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns:
+        repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      border: 1px solid #e2e8f0;
+      transition: 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 8px 25px #0000000d;
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      color: #1e40af;
+    }
+
+    .card p {
+      color: #64748b;
+      font-size: 14px;
+    }
+
+    .card a {
+      display: inline-block;
+      margin-top: 15px;
+      color: #2563eb;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: bold;
+    }
+
+    .cert-list {
+      display: grid;
+      gap: 15px;
+    }
+
+    .cert {
+      background: white;
+      padding: 18px;
+      border-left: 4px solid #2563eb;
+      border-radius: 5px;
+    }
+
+    .contact a {
+      color: #2563eb;
+      text-decoration: none;
+      margin-right: 18px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #17243b;
+      color: white;
+      font-size: 13px;
+    }
+
+    @media(max-width: 650px) {
+      nav {
+        padding: 15px 5%;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+
+      nav div {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      nav a {
+        margin-left: 0;
+      }
+
+      section {
+        padding: 55px 7%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <nav>
+    <h2>Portfolio.</h2>
+    <div>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <small>COMPUTER SCIENCE ENGINEER</small>
+
+    <h1>Hello, I'm <span>Sarugolu Flora Disowja</span></h1>
+
+    <p>
+     Iam a Computer Science student interested
+      in Cloud Computing, DevOps, Software Engineering
+      and Artificial Intelligence.
+      Passionate about building practical technical solutions
+      and learning through real-world projects.
+    </p>
+
+    <a class="btn" href="#projects">Explore My Projects</a>
+  </section>
+
+  <section id="about" class="light">
+    <h2 class="heading">About Me</h2>
+
+    <p class="about-text">
+      I am a final-year B.Tech student in Computer Science
+      and Engineering, graduating in 2027.
+
+      I have experience working with cloud technologies,
+      software development and AI-based applications.
+      I am interested in solving technical problems,
+      contributing to open-source projects and
+      developing reliable software systems.
+    </p>
+  </section>
+
+  <section id="skills">
+    <h2 class="heading">Technical Skills</h2>
+
+    <div class="skills">
+      <span class="skill">Python</span>
+      <span class="skill">Java</span>
+      <span class="skill">C</span>
+      <span class="skill">SQL</span>
+      <span class="skill">AWS</span>
+      <span class="skill">Google Cloud</span>
+      <span class="skill">Docker</span>
+      <span class="skill">Kubernetes</span>
+      <span class="skill">Jenkins</span>
+      <span class="skill">Git & GitHub</span>
+      <span class="skill">React</span>
+      <span class="skill">Flask</span>
+      <span class="skill">Machine Learning</span>
+      <span class="skill">DevOps</span>
+    </div>
+  </section>
+
+  <section id="projects" class="light">
+    <h2 class="heading">My Projects</h2>
+
+    <div class="projects">
+
+      <div class="card">
+        <h3>Quick-Check</h3>
+        <p>
+          AI-assisted certificate verification and
+          fraud detection system using OCR, QR
+          verification and duplicate detection.
+        </p>
+        <a href="#" target="_blank">GitHub Repository →</a>
+      </div>
+
+      <div class="card">
+        <h3>AI TravelMate</h3>
+        <p>
+          A cloud-based travel assistance application
+          using Google Cloud and AWS technologies.
+        </p>
+        <a href="#" target="_blank">GitHub Repository →</a>
+      </div>
+
+      <div class="card">
+        <h3>Resume Screening Platform</h3>
+        <p>
+          AWS-based resume processing and ranking
+          application using Lambda, API Gateway,
+          S3 and DynamoDB.
+        </p>
+        <a href="#" target="_blank">GitHub Repository →</a>
+      </div>
+
+      <div class="card">
+        <h3>Student Exam Portal</h3>
+        <p>
+          Web-based examination platform built
+          using React, Spring Boot and MySQL.
+        </p>
+        <a href="#" target="_blank">GitHub Repository →</a>
+      </div>
+
+      <div class="card">
+        <h3>TraceMind</h3>
+        <p>
+          Research and development concept for
+          intelligent incident detection and
+          root-cause analysis in microservices.
+          Currently under development.
+        </p>
+        <a href="#" target="_blank">Project Details →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="certifications">
+    <h2 class="heading">Certifications</h2>
+
+    <div class="cert-list">
+      <div class="cert">
+        <strong>AWS Certified Developer – Associate</strong>
+        <p>Amazon Web Services | 2026</p>
+      </div>
+
+      <div class="cert">
+        <strong>Google Cloud Engineering Certificate</strong>
+        <p>Google Cloud</p>
+      </div>
+
+      <div class="cert">
+        <strong>AWS Academy Certifications</strong>
+        <p>Cloud Foundations, Cloud Developing
+          and Generative AI Foundations</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="light contact">
+    <h2 class="heading">Contact Me</h2>
+
+    <p>
+      I am interested in software engineering,
+      cloud computing and open-source opportunities.
+    </p>
+
+    <p style="margin-top:20px">
+      <a href="mailto:floradisowja@gmail.com">Email</a>
+      <a href="https://github.com/floradisowja-sarugolu">GitHub</a>
+      <a href="https://www.linkedin.com/in/floradisowja-sarugolu-77ab74353/">LinkedIn</a>
+    </p>
+
+    <a class="btn" href="Resume.pdf" download>
+      Download Resume
+    </a>
+  </section>
+
+  <footer>
+    © 2026 Sarugolu Flora Disowja | Developer Portfolio
+  </footer>
+
+</body>
+</html>
